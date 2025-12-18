@@ -15,12 +15,17 @@ For example, a `Notification` and an `EmailNotification` have an inheritance rel
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. It's an inheritance relationship because a `room` is a part of the `house`.
+
+2. It's a composition relationship because a `vehicle` and a `bicycle` don't share the same instances. 
+
+3. It's a composition relationship because a `school` has many `teachers`.
+
+4. It's an inheritance relationship because a `penguin` is a type of `bird` and they share same instances of object. 
+
+5.  It's a composition relationship because an `order` can have many `orderItem`. 
+
+6. It's an inheritance relationship because a `checkingAccount` is a type of `bankAccount` and they share same instances of object. 
 
 ---
 
@@ -34,7 +39,9 @@ b) In the `Library` class from Problem 2, the `books` and `checkedOut` arrays ar
 
 ### Response 2
 
-a) Your response...
+a) The purpose of making a property private is to not accidentally change the value of it or modifying it.
+- It can be easier for later on if we want to do any changing to that value. 
+- It's also much easier and cleaner to read.  
 
 b) Your response...
 
